@@ -1,0 +1,148 @@
+{
+  "profile": {
+    "fullName": "Nicy K Kabir",
+    "title": "Flutter Developer",
+    "subtitle": "Mobile Application Developer | Cross-Platform App Developer",
+    "summary": "Flutter Developer with 6 months of internship experience in building cross-platform mobile applications using Flutter and Dart. Proficient in creating responsive UIs, integrating REST APIs, and implementing Firebase solutions, with hands-on experience in MVVM architecture and delivering seamless user experiences.",
+    "location": "Eranakulam, Kerala",
+    "email": "nicyshai@gmail.com",
+    "phone": "+9995723146",
+    "profileImage": "assets/images/profile_image.png",
+    "resumeAsset": "assets/resume/resume.pdf"
+  },
+  "socialLinks": {
+    "github": "https://github.com/nicyshai",
+    "linkedin": "https://www.linkedin.com/in/nicy-k-kabeer-3b30043b5/",
+    "email": "nicyshai@gmail.com",
+    "phone": "+9995723146",
+    "whatsapp": "+9995723146"
+  },
+  "skills": [
+    { "category": "Languages", "items": ["Dart"] },
+    { "category": "Frameworks", "items": ["Flutter"] },
+    { "category": "Backend & APIs", "items": ["Firebase", "REST API"] },
+    { "category": "Architecture", "items": ["MVVM", "MVC"] },
+    { "category": "State Management", "items": ["Provider", "GetX", "Bloc", "Riverpod"] },
+    { "category": "Tools", "items": ["Android Studio", "VS Code", "Git", "GitHub"] },
+    { "category": "Mobile Development", "items": ["Cross-Platform (Android & iOS)"] },
+    { "category": "Deployment", "items": ["Google Play Store", "Apple App Store"] }
+  ],
+  "experience": [
+    {
+      "role": "Flutter Developer Intern",
+      "company": "Luminar Technolab, Kochi",
+      "duration": "Dec 2025 - Current",
+      "responsibilities": [
+        "Developed two cross-platform mobile applications using MVVM architecture with REST APIs, Firebase, and SQLite for real-time data handling.",
+        "Designed responsive UI for Android and iOS, while using Git for version control, code reviews, debugging, and issue resolution."
+      ]
+    },
+    {
+      "role": "Flutter Developer ",
+      "company": "Luminar Technolab, Kochi",
+      "duration": "Dec 2025 - Current",
+      "responsibilities": [
+        "Developed two cross-platform mobile applications using MVVM architecture with REST APIs, Firebase, and SQLite for real-time data handling.",
+        "Designed responsive UI for Android and iOS, while using Git for version control, code reviews, debugging, and issue resolution."
+      ]
+    },
+    {
+      "role": "Flutter Developer ",
+      "company": "Luminar Technolab, Kochi",
+      "duration": "Dec 2025 - Current",
+      "responsibilities": [
+        "Developed two cross-platform mobile applications using MVVM architecture with REST APIs, Firebase, and SQLite for real-time data handling.",
+        "Designed responsive UI for Android and iOS, while using Git for version control, code reviews, debugging, and issue resolution."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Amazon Prime Video Clone App",
+      "description": "A Prime Video-style Flutter application built with responsive UI and reusable widgets for Android and iOS platforms.",
+      "technologies": ["Flutter", "Dart"],
+      "features": [
+        "Bottom Navigation Bar",
+        "Carousel Slider",
+        "Smooth screen navigation",
+        "Video streaming integration",
+        "Reusable, scalable widgets"
+      ],
+      "github": "https://github.com/nicyshai/prime-video",
+      "liveDemo": null,
+      "apk": null
+    },
+    {
+      "name": "Amazon Prime Video Clone App",
+      "description": "A Prime Video-style Flutter application built with responsive UI and reusable widgets for Android and iOS platforms.",
+      "technologies": ["Flutter", "Dart"],
+      "features": [
+        "Bottom Navigation Bar",
+        "Carousel Slider",
+        "Smooth screen navigation",
+        "Video streaming integration",
+        "Reusable, scalable widgets"
+      ],
+      "github": "https://github.com/nicyshai/prime-video",
+      "liveDemo": null,
+      "apk": null
+    },
+    {
+      "name": "Amazon Prime Video Clone App",
+      "description": "A Prime Video-style Flutter application built with responsive UI and reusable widgets for Android and iOS platforms.",
+      "technologies": ["Flutter", "Dart"],
+      "features": [
+        "Bottom Navigation Bar",
+        "Carousel Slider",
+        "Smooth screen navigation",
+        "Video streaming integration",
+        "Reusable, scalable widgets"
+      ],
+      "github": "https://github.com/nicyshai/prime-video",
+      "liveDemo": null,
+      "apk": null
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Arts (M.A.) in Economics",
+      "institution": "Mahatma Gandhi University, Kottayam, Kerala",
+      "year": "2014 - 2016"
+    },
+    {
+      "degree": "Bachelor of Education (B.Ed.) in Social Science",
+      "institution": "Mahatma Gandhi University, Kottayam, Kerala",
+      "year": "2011 - 2012"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Flutter Android and iOS App Development",
+      "organization": "Luminar Technolab, Kochi",
+      "year": "Dec 2025 - Current"
+    }
+  ],
+  "achievements": [],
+  "services": [
+    {
+      "title": "Cross-Platform App Development",
+      "description": "Building performant Android & iOS apps from a single Flutter/Dart codebase.",
+      "icon": "phone_iphone"
+    },
+    {
+      "title": "REST API & Firebase Integration",
+      "description": "Connecting apps to backends and real-time services using REST APIs and Firebase.",
+      "icon": "cloud_sync"
+    },
+    {
+      "title": "MVVM / Clean Architecture",
+      "description": "Structuring apps with MVVM & MVC for maintainable, testable, scalable codebases.",
+      "icon": "architecture"
+    },
+    {
+      "title": "State Management Solutions",
+      "description": "Implementing Provider, GetX, Bloc, or Riverpod for predictable app state.",
+      "icon": "hub"
+    }
+  ]
+}
